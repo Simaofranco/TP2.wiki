@@ -1,0 +1,1 @@
+Nas funções do gerente criamos dois menus, um para o próprio gerente e outro para os utilizadores 
