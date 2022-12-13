@@ -1,7 +1,7 @@
 # FUNÇÕES DO CLIENTE #
 
 **1. ver_eventos**
-    Esta função serve para Percorre os dicionarios dos eventos e mostra os seu items.
+    Esta função serve para percorrer os dicionarios dos eventos e mostra os seu items.
    
     def ver_eventos(dic1, dic2, dic3):    
     
