@@ -2,25 +2,81 @@
 
 **1. criar_evento**
     Esta função serve para criar um evento.
+    
+    def criar_evento(dic):
+    dic['nome'] = input("Insira o nome do evento:")
+    dic['artista'] = input("Insira o nome do artista:")
+    dic['data'] = input("Insira a data do evento:")
+    dic['hora'] = input("Insira a hora do evento:")
+    dic['local'] = input("Insira o nome do local do evento:")  
+    return dic
 
 **2. ver_bilhetes**
     Esta função serve para ver todos os bilhetes.
 
+    def ver_bilhetes(bilhetes):
+
+    for i in bilhetes:
+        print(i)
+
 **3. preço_bancadas**
     Esta função serve para atribuir o preço para cada bancada.
+
+    def preço_bancadas(bancadas):
+   
+    for keys in bancadas.keys():
+        bancadas[keys] = int(input("Insira o preço da bancada " + keys + ":"))
+    return bancadas
 
 **4. eliminar_eventos**
     Esta função serve para eliminar os items de um evento.
 
+    def eliminar_eventos(dic):
+ 
+    del dic['nome']
+    del dic['artista']
+    del dic['data']
+    del dic['hora']
+    del dic['local']
+    return dic
+
 **5. eliminar_bancadas**
     Esta função serve para elimina os preços das bancadas do evento .
+
+    def eliminar_bancadas(dic):
+
+    del dic['A']
+    del dic['B']
+    del dic['C']
+    del dic['D']
+    return dic
 
 **6. resetar_bilhetes**
     Esta função serve para reseta a lista dos bilhetes do evento.
 
+    def resetar_bilhetes(lista):
+
+    lista = ['A1','A2','A3','A4','A5','B1','B2','B3','B4','B5','C1','C2','C3','C4','C5','D1','D2','D3','D4','D5',]
+    return lista
+
+
 **7. editar_evento**
     Esta função serve para edita um evento, atribui novos items ao dic do evento.
 
+    def editar_evento(dic):
+
+    dic['nome'] = input("Insira um novo nome do evento:")
+    dic['artista'] = input("Insira um novo nome do artista:")
+    dic['data'] = input("Insira uma nova data do evento:")
+    dic['hora'] = input("Insira uma nova hora do evento:")
+    dic['local'] = input("Insira um novo nome do local do evento:")    
+    return dic
+
+
 **8. editar_bancadas**
     Esta função serve para editar os preços de cada bancada.
+
+    for keys in bancadas.keys():
+        bancadas[keys] = int(input("Insira um novo preço da bancada " + keys + ":"))
+    return bancadas
     
