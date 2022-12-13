@@ -4,7 +4,6 @@
     Esta função serve para percorrer os dicionarios dos eventos e mostra os seu items.
    
     def ver_eventos(dic1, dic2, dic3):    
-    
     print("Evento 1:\n")
     for keys in dic1.keys():
         print(keys+": "+dic1[keys])
