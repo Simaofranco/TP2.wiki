@@ -8,7 +8,7 @@ Os eventos são guardados em dicionarios com os dados nome, artista, data do eve
 
 **2. Bancadas**
     
-As bancadas são guardadas em dicionarios, e cada bancada(key) corresponde a um preço(item):~
+As bancadas são guardadas em dicionarios, e cada bancada(key) corresponde a um preço(item):
     
     bancadas_1 = {'A':0,'B':0,'C':0,'D':0}
 
